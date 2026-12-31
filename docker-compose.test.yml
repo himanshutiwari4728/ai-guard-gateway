@@ -1,0 +1,15 @@
+services:
+  attack-test:
+    build: .
+    network_mode: none          # no internet, no access to other machines
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 4g
+    pids_limit: 200
+    working_dir: /tmp
+    command: python /app/attack_test_v3.py
+    environment:
+      HF_HUB_OFFLINE: "1"
+      # No production keys or data in this file

@@ -1,0 +1,5 @@
+users.json
+guard.log
+.env
+__pycache__/
+.venv/
