@@ -1,4 +1,4 @@
-# ai-guard-gateway
+
 # AI Guard Pipeline
 
 A learning project showing layered security around an AI model. It is a starter, not a production system.
